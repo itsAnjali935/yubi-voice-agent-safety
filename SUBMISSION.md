@@ -3,7 +3,7 @@
 - **Candidate Name:** ANJALI KUMARI
 - **Institution & Roll Identifier:** VIT BHOPAL UNIVERSITY | 23BCE10356
 - **GitHub Repository Link:** https://github.com/itsAnjali935/yubi-voice-agent-safety
-- **Target Commit Hash:** Provided separately to the campus coordinator upon final push
+- **Target Commit Hash:** ab12922e4fb5f87a56ee6625866aba97faffab56
 
 ---
 
